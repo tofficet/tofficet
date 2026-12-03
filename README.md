@@ -4,6 +4,7 @@
 ![Python](https://shields.io)
 ![PostgreSQL](https://shields.io)
 ![Git](https://shields.io)
+![macOS](https://shields.io)
 
 ### 📊 GitHub Activity
 
